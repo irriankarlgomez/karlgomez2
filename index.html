@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #a9b8ff, #d7d9ff);
+            display: flex;
+            justify-content: center;
+            padding: 40px 10px;
+        }
+
+        .card {
+            background: white;
+            width: 340px;
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .profile-pic {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 4px solid #8aa0ff;
+            margin: auto;
+        }
+
+        .profile-pic img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        h2 {
+            margin-top: 15px;
+            margin-bottom: 5px;
+        }
+
+        .course {
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        button {
+            width: 100%;
+            background: #eef2ff;
+            border: none;
+            padding: 12px;
+            margin: 8px 0;
+            border-radius: 12px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #dfe5ff;
+        }
+
+        .output {
+            margin-top: 20px;
+            background: #f6f6ff;
+            border-radius: 12px;
+            padding: 15px;
+            text-align: left;
+            display: none;
+            white-space: pre-line;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <!-- Updated profile picture -->
+        <div class="profile-pic">
+            <img src="profile.jpeg" alt="Profile Picture">
+        </div>
+
+        <h2>Gomez.Irrian Karl</h2>
+        <div class="course">BSIT</div>
+
+        <!-- Buttons -->
+        <button onclick="showInfo('info')">MY INFO</button>
+        <button onclick="showInfo('about')">ABOUT ME</button>
+        <button onclick="showInfo('hobbies')">HOBBIES</button>
+        <button onclick="showInfo('favorites')">FAVORITES</button>
+        <button onclick="showInfo('achievements')">ACHIEVEMENTS</button>
+        <button onclick="showInfo('contact')">CONTACT INFO</button>
+
+        <!-- Output Section -->
+        <div id="output" class="output"></div>
+    </div>
+
+    <script>
+        function showInfo(type) {
+            const output = document.getElementById("output");
+            let text = "";
+
+            if (type === "info") {
+                text =
+                    `MY INFO
+Name: Gomez, Karl irrian V.
+Age: 22
+Birthday: Jan 1, 2003
+Status: Single`;
+            }
+
+            else if (type === "about") {
+                text =
+                    `ABOUT ME
+Hello I'm Irrian Karl Gomez, I love playing Online games,Basketball,and Badminton`;
+            }
+
+            else if (type === "hobbies") {
+                text =
+                    `HOBBIES
+Drawing, watching anime and movies, sleeping, and travel.`;
+            }
+
+            else if (type === "favorites") {
+                text =
+                    `FAVORITES
+Foods: sisig, kaldireta, menudo, sinigang, adobo
+Colors: black,white,blue`;
+            }
+
+            else if (type === "achievements") {
+                text =
+                    `ACHIEVEMENTS
+• Certificate of Best in Research Presenter
+• Certificate of Best in Research Proposal G12`;
+            }
+
+            else if (type === "contact") {
+                text =
+                    `CONTACT INFO
+Email: karlgomez@gmail.com
+Facebook: Karl Irrian Gomez
+Instagram: karl not simp
+Telegram: skibidi karl.
+TikTok: karlGg.
+Number: 09192345678`;
+            }
+
+            output.style.display = "block";
+            output.textContent = text;
+        }
+    </script>
+
+</body>
+
+</html>
